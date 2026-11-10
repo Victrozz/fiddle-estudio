@@ -44,6 +44,12 @@ jobs:
       # Instala y baja el código de fiddle (main): la tarjeta y la caja de los vídeos.
       - run: npm ci
 
+      # El logo del cierre es el de la app (LogoFiddle). Desde el 10-11-2026 es el lacre;
+      # si la app que se ha bajado aún lleva el violín, mejor no renderizar que sacar
+      # un vídeo con la marca vieja.
+      - name: Comprobar que la app lleva el lacre
+        run: test -f vendor/fiddle/src/lib/lacre.js || { echo "La app bajada no tiene src/lib/lacre.js: aún lleva el violín. No se renderiza."; exit 1; }
+
       # Sin tarjeta gráfica: el 3D va por software (swangle). Lento, pero sale igual.
       - name: Render
         run: |

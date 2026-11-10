@@ -32,10 +32,16 @@ en 650-750 con el interletraje apretado (-0,035 em); texto en 500-600.
 
 ## Logo
 
-El de la web de fiddle (`LogoFiddle`): el dibujo y la palabra «fiddle» en minúsculas. Los
-vídeos lo cogen de ahí (`src/comun/Cierre.tsx`), así que cuando cambie en la web cambia
-aquí. Ficheros sueltos en `public/marca/logos/` (el actual y el antiguo, la «f.» rosa) e
-iconos de la app en `public/marca/iconos/`.
+El de la web de fiddle (`LogoFiddle`): un sello de lacre verde con la f recortada y el
+nombre «fiddle» en minúsculas (desde el 10-11-2026; antes, un violín). Los vídeos lo
+cogen de ahí (`src/comun/Cierre.tsx`), así que cuando cambie en la web cambia aquí. Ficheros
+sueltos en `public/marca/logos/` (`fiddle-lacre.svg`, el sello; `fiddle-lacre-nombre.svg`,
+sello y nombre; `fiddle-lacre-1024.png`) e iconos de la app en `public/marca/iconos/`. El
+violín y la «f.» rosa ya no están: se ven en el historial de git.
+
+**Ojo:** el logo de los vídeos es el de la rama `main` de la app. Mientras el lacre no esté
+allí, `gh workflow run render.yml` se niega a renderizar (lo comprueba) y en local hay que
+usar `FIDDLE_DIR=../fiddle`.
 
 ## La tarjeta
 
